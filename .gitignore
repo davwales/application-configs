@@ -1,0 +1,15 @@
+# This branch is checked out inside ~/.config/herdr-app, which Herdr fills with
+# its own files. Track only the Ouranos pieces; ignore everything else.
+/*
+!/.gitignore
+!/README.md
+!/mods/
+/mods/*
+!/mods/ouranos-*/
+!/layouts/
+/layouts/*
+!/layouts/ouranos-herdr.json
+
+# Written into every mod folder by Herdr.
+gpui-kit.d.ts
+jsconfig.json

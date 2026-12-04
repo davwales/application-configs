@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Git changes",
+  "palette": [
+    { "title": "Toggle Git changes panel", "command": "layout.toggle", "args": { "id": "ouranos-git" }, "words": "git diff changes scm source control hunk" }
+  ]
+}

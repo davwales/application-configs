@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Plan",
+  "palette": [
+    { "title": "Toggle Plan panel", "command": "layout.toggle", "args": { "id": "ouranos-plan" }, "words": "plan markdown md claude plans" }
+  ]
+}
